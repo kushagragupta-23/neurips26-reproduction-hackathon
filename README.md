@@ -6,6 +6,9 @@ cost **$13.55**.
 
 ## Live artifacts
 
+Org-namespace mirrors (official hackathon presence): [FOGO](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-repro-2606.10406) · [SDS-LoRA](https://huggingface.co/spaces/Neurips-2026-MLIntern-Repro/neurips26-repro-2606.16454)
+
+
 | Artifact | Link |
 |---|---|
 | FOGO audit Space | https://huggingface.co/spaces/kushagragupta1998/neurips26-repro-2606.10406 |
