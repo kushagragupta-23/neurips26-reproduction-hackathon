@@ -61,3 +61,4 @@ verdict.innerHTML='Verdict: '+esc(D.verdict.toUpperCase())+'<br><small>'+esc(D.r
 table.innerHTML='<table><tr><th>method</th><th>n</th><th>AP mean±std</th><th>AF mean±std</th><th>GPU-hours</th></tr>'+Object.entries(D.summary).map(([m,s])=>`<tr><td>${m}</td><td>${s.n}</td><td>${s.ap_mean.toFixed(2)} ± ${s.ap_std.toFixed(2)}</td><td>${s.af_mean.toFixed(2)} ± ${s.af_std.toFixed(2)}</td><td>${s.gpu_hours.toFixed(3)}</td></tr>`).join('')+'</table>';
 draw();
 </script>
+<div class=card style="margin-top:18px"><h2>Source mirror</h2><p>Full project mirror (all code, analysis, manifests): <a href="https://github.com/kushagragupta-23/neurips26-reproduction-hackathon"><b>github.com/kushagragupta-23/neurips26-reproduction-hackathon</b></a></p></div>
