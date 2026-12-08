@@ -1,0 +1,11 @@
+# upstream clones (public repos, kept pristine locally)
+FOGO/
+SDS-LoRA/
+# large copyrighted paper PDFs
+paper_sources/
+# scratch
+tmp_peft_inspect/
+__pycache__/
+*.pyc
+# local run logs (public copies live in the HF results datasets)
+*.log

@@ -1,0 +1,16 @@
+{
+  "elapsed_s": 181.20477294921875,
+  "epochs": 5,
+  "gpu": "L4",
+  "max_steps": 0,
+  "method": "sdslora",
+  "rank": 32,
+  "returncode": 0,
+  "run_id": "20261206-185539-full",
+  "seed": 2,
+  "upstream": {
+    "sha": "7f38a756e5e12a1b990f795e13e771cc1b4d5df3",
+    "url": "https://github.com/JungHunOh/SDS-LoRA_NeurIPS2026"
+  },
+  "vision_harness": "custom reproduction harness; upstream repo has no vision runner"
+}

@@ -1,0 +1,773 @@
+{
+  "paper": {
+    "fogo": {
+      "af": 4.21,
+      "af_std": 0.85,
+      "ap": 90.24
+    },
+    "muon": {
+      "af": 7.56,
+      "af_std": 0.9,
+      "ap": 89.2
+    }
+  },
+  "reason": "AF gap Muon-FOGO=0.78 points; AP difference FOGO-Muon=0.33 points.",
+  "rows": [
+    {
+      "average_forgetting": 10.5,
+      "average_performance": 86.9,
+      "backward_transfer": -9.6,
+      "cell": "adam_order0_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1514.0390706062317,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "adam",
+        "ORDERS": "0",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.42056640850173105,
+      "gpu_memory_mb_peak_observed": 4737.0,
+      "method": "adam",
+      "order": 0,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 10.7,
+      "average_performance": 87.5,
+      "backward_transfer": -9.6,
+      "cell": "adam_order0_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1582.3994135856628,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "adam",
+        "ORDERS": "0",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.4395553926626841,
+      "gpu_memory_mb_peak_observed": 4738.0,
+      "method": "adam",
+      "order": 0,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 11.5,
+      "average_performance": 86.9,
+      "backward_transfer": -10.2,
+      "cell": "adam_order1_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1623.833617925644,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "adam",
+        "ORDERS": "1",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.4510648938682344,
+      "gpu_memory_mb_peak_observed": 4586.0,
+      "method": "adam",
+      "order": 1,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 12.0,
+      "average_performance": 86.9,
+      "backward_transfer": -11.1,
+      "cell": "adam_order1_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1701.0097970962524,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "adam",
+        "ORDERS": "1",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.47250272141562566,
+      "gpu_memory_mb_peak_observed": 4585.0,
+      "method": "adam",
+      "order": 1,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 7.3999999999999995,
+      "average_performance": 85.5,
+      "backward_transfer": -6.2,
+      "cell": "adam_order2_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1707.9272122383118,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "adam",
+        "ORDERS": "2",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.4744242256217533,
+      "gpu_memory_mb_peak_observed": 4591.0,
+      "method": "adam",
+      "order": 2,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 6.800000000000001,
+      "average_performance": 88.2,
+      "backward_transfer": -6.2,
+      "cell": "adam_order2_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1703.5441756248474,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "adam",
+        "ORDERS": "2",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.4732067154513465,
+      "gpu_memory_mb_peak_observed": 4591.0,
+      "method": "adam",
+      "order": 2,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 5.8999999999999995,
+      "average_performance": 91.10000000000001,
+      "backward_transfer": -5.2,
+      "cell": "fogo_order0_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 2047.999902009964,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "fogo",
+        "ORDERS": "0",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.5688888616694344,
+      "gpu_memory_mb_peak_observed": 4724.0,
+      "method": "fogo",
+      "order": 0,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 5.6000000000000005,
+      "average_performance": 91.4,
+      "backward_transfer": -5.3,
+      "cell": "fogo_order0_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 2089.6078839302063,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "fogo",
+        "ORDERS": "0",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.5804466344250573,
+      "gpu_memory_mb_peak_observed": 4723.0,
+      "method": "fogo",
+      "order": 0,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 8.7,
+      "average_performance": 88.8,
+      "backward_transfer": -7.6,
+      "cell": "fogo_order1_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 2159.4284434318542,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "fogo",
+        "ORDERS": "1",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.5998412342866262,
+      "gpu_memory_mb_peak_observed": 4639.0,
+      "method": "fogo",
+      "order": 1,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 7.8,
+      "average_performance": 89.5,
+      "backward_transfer": -6.9,
+      "cell": "fogo_order1_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 2167.8334097862244,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "fogo",
+        "ORDERS": "1",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.6021759471628401,
+      "gpu_memory_mb_peak_observed": 4639.0,
+      "method": "fogo",
+      "order": 1,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 5.2,
+      "average_performance": 88.1,
+      "backward_transfer": -4.9,
+      "cell": "fogo_order2_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 2165.6193594932556,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "fogo",
+        "ORDERS": "2",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.601560933192571,
+      "gpu_memory_mb_peak_observed": 4653.0,
+      "method": "fogo",
+      "order": 2,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 6.6000000000000005,
+      "average_performance": 86.6,
+      "backward_transfer": -5.800000000000001,
+      "cell": "fogo_order2_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 2178.1223514080048,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "fogo",
+        "ORDERS": "2",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.6050339865022235,
+      "gpu_memory_mb_peak_observed": 4653.0,
+      "method": "fogo",
+      "order": 2,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 7.7,
+      "average_performance": 89.5,
+      "backward_transfer": -6.6000000000000005,
+      "cell": "muon_order0_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1669.8986897468567,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "muon",
+        "ORDERS": "0",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.4638607471519046,
+      "gpu_memory_mb_peak_observed": 4593.0,
+      "method": "muon",
+      "order": 0,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 6.7,
+      "average_performance": 90.3,
+      "backward_transfer": -5.7,
+      "cell": "muon_order0_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1813.7710082530975,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "muon",
+        "ORDERS": "0",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.5038252800703049,
+      "gpu_memory_mb_peak_observed": 4594.0,
+      "method": "muon",
+      "order": 0,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 11.0,
+      "average_performance": 87.5,
+      "backward_transfer": -10.0,
+      "cell": "muon_order1_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1750.11234998703,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "muon",
+        "ORDERS": "1",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.4861423194408417,
+      "gpu_memory_mb_peak_observed": 4559.0,
+      "method": "muon",
+      "order": 1,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 8.1,
+      "average_performance": 88.7,
+      "backward_transfer": -7.3,
+      "cell": "muon_order1_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1647.117139339447,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "muon",
+        "ORDERS": "1",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.45753253870540195,
+      "gpu_memory_mb_peak_observed": 4559.0,
+      "method": "muon",
+      "order": 1,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 5.2,
+      "average_performance": 88.3,
+      "backward_transfer": -4.5,
+      "cell": "muon_order2_seed0",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1876.1999757289886,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "muon",
+        "ORDERS": "2",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "0"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.5211666599247191,
+      "gpu_memory_mb_peak_observed": 4552.0,
+      "method": "muon",
+      "order": 2,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 0,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    },
+    {
+      "average_forgetting": 5.800000000000001,
+      "average_performance": 89.2,
+      "backward_transfer": -4.2,
+      "cell": "muon_order2_seed1",
+      "command": "bash scripts/run_pacs.sh",
+      "dataset": {
+        "repo": "flwrlabs/pacs",
+        "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+      },
+      "elapsed_s": 1714.9683701992035,
+      "env": {
+        "CL": "er",
+        "DEVICE": "cuda:0",
+        "EXTRA_ARGS": "",
+        "METHODS": "muon",
+        "ORDERS": "2",
+        "PACS_ROOT": "/results/pacs-data/PACS",
+        "SEEDS": "1"
+      },
+      "epochs_per_domain": 15,
+      "gpu": "T4",
+      "gpu_hours": 0.4763801028331121,
+      "gpu_memory_mb_peak_observed": 4552.0,
+      "method": "muon",
+      "order": 2,
+      "returncode": 0,
+      "run_id": "20261206-193507-parallel-full-with-adam",
+      "seed": 1,
+      "upstream": {
+        "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+        "url": "https://github.com/cruiseresearchgroup/FOGO"
+      }
+    }
+  ],
+  "summary": {
+    "adam": {
+      "af_mean": 9.816666666666666,
+      "af_std": 2.1812076165891834,
+      "ap_mean": 86.98333333333333,
+      "ap_std": 0.890879715038269,
+      "cells": [
+        {
+          "af": 10.5,
+          "ap": 86.9,
+          "order": 0,
+          "seed": 0
+        },
+        {
+          "af": 11.5,
+          "ap": 86.9,
+          "order": 1,
+          "seed": 0
+        },
+        {
+          "af": 7.3999999999999995,
+          "ap": 85.5,
+          "order": 2,
+          "seed": 0
+        },
+        {
+          "af": 10.7,
+          "ap": 87.5,
+          "order": 0,
+          "seed": 1
+        },
+        {
+          "af": 12.0,
+          "ap": 86.9,
+          "order": 1,
+          "seed": 1
+        },
+        {
+          "af": 6.800000000000001,
+          "ap": 88.2,
+          "order": 2,
+          "seed": 1
+        }
+      ],
+      "gpu_hours": 2.731320357521375,
+      "n": 6,
+      "peak_gpu_memory_mb": 4738.0
+    },
+    "fogo": {
+      "af_mean": 6.633333333333333,
+      "af_std": 1.363329258347618,
+      "ap_mean": 89.25,
+      "ap_std": 1.8251027368342914,
+      "cells": [
+        {
+          "af": 5.8999999999999995,
+          "ap": 91.10000000000001,
+          "order": 0,
+          "seed": 0
+        },
+        {
+          "af": 8.7,
+          "ap": 88.8,
+          "order": 1,
+          "seed": 0
+        },
+        {
+          "af": 5.2,
+          "ap": 88.1,
+          "order": 2,
+          "seed": 0
+        },
+        {
+          "af": 5.6000000000000005,
+          "ap": 91.4,
+          "order": 0,
+          "seed": 1
+        },
+        {
+          "af": 7.8,
+          "ap": 89.5,
+          "order": 1,
+          "seed": 1
+        },
+        {
+          "af": 6.6000000000000005,
+          "ap": 86.6,
+          "order": 2,
+          "seed": 1
+        }
+      ],
+      "gpu_hours": 3.557947597238752,
+      "n": 6,
+      "peak_gpu_memory_mb": 4724.0
+    },
+    "muon": {
+      "af_mean": 7.416666666666667,
+      "af_std": 2.0701851769024593,
+      "ap_mean": 88.91666666666667,
+      "ap_std": 0.9765585833254786,
+      "cells": [
+        {
+          "af": 7.7,
+          "ap": 89.5,
+          "order": 0,
+          "seed": 0
+        },
+        {
+          "af": 11.0,
+          "ap": 87.5,
+          "order": 1,
+          "seed": 0
+        },
+        {
+          "af": 5.2,
+          "ap": 88.3,
+          "order": 2,
+          "seed": 0
+        },
+        {
+          "af": 6.7,
+          "ap": 90.3,
+          "order": 0,
+          "seed": 1
+        },
+        {
+          "af": 8.1,
+          "ap": 88.7,
+          "order": 1,
+          "seed": 1
+        },
+        {
+          "af": 5.800000000000001,
+          "ap": 89.2,
+          "order": 2,
+          "seed": 1
+        }
+      ],
+      "gpu_hours": 2.9089076481262843,
+      "n": 6,
+      "peak_gpu_memory_mb": 4594.0
+    }
+  },
+  "verdict": "falsified"
+}

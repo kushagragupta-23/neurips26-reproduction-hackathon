@@ -1,0 +1,4 @@
+torch
+numpy
+gradio>=4.0
+matplotlib

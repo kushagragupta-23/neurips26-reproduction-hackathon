@@ -1,0 +1,282 @@
+[
+  {
+    "object_id": "ap-0BFuvKAOQid60BIsZJiSt7",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00049627"
+  },
+  {
+    "object_id": "ap-0BFuvKAOQid60BIsZJiSt7",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Memory",
+    "cost": "0.00119851"
+  },
+  {
+    "object_id": "ap-0BFuvKAOQid60BIsZJiSt7",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "T4",
+    "cost": "0.05519998"
+  },
+  {
+    "object_id": "ap-0BFuvKAOQid60BIsZJiSt7",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "CPU",
+    "cost": "0.00785005"
+  },
+  {
+    "object_id": "ap-7O6vLYA1Sb5zcFmX66Bzwt",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00001671"
+  },
+  {
+    "object_id": "ap-7O6vLYA1Sb5zcFmX66Bzwt",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Memory",
+    "cost": "0.02813190"
+  },
+  {
+    "object_id": "ap-7O6vLYA1Sb5zcFmX66Bzwt",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "L4",
+    "cost": "1.54340145"
+  },
+  {
+    "object_id": "ap-7O6vLYA1Sb5zcFmX66Bzwt",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "CPU",
+    "cost": "0.28843755"
+  },
+  {
+    "object_id": "ap-C8boYmQuAc1stLm2iUt7Ve",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00008330"
+  },
+  {
+    "object_id": "ap-C8boYmQuAc1stLm2iUt7Ve",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Memory",
+    "cost": "0.00006944"
+  },
+  {
+    "object_id": "ap-C8boYmQuAc1stLm2iUt7Ve",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "CPU",
+    "cost": "0.00271067"
+  },
+  {
+    "object_id": "ap-EtbQfbT39qGQGH0jU8rxEm",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00085323"
+  },
+  {
+    "object_id": "ap-EtbQfbT39qGQGH0jU8rxEm",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Memory",
+    "cost": "0.00069342"
+  },
+  {
+    "object_id": "ap-EtbQfbT39qGQGH0jU8rxEm",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "L4",
+    "cost": "0.05097805"
+  },
+  {
+    "object_id": "ap-EtbQfbT39qGQGH0jU8rxEm",
+    "description": "kushagra-sdslora-cars-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "CPU",
+    "cost": "0.00468214"
+  },
+  {
+    "object_id": "ap-SfZV53IPunvzENiWXN2Rsx",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00041040"
+  },
+  {
+    "object_id": "ap-SfZV53IPunvzENiWXN2Rsx",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Memory",
+    "cost": "0.00008971"
+  },
+  {
+    "object_id": "ap-SfZV53IPunvzENiWXN2Rsx",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "CPU",
+    "cost": "0.00413248"
+  },
+  {
+    "object_id": "ap-o17lPj6jjElmmCGJ0JDcw9",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Memory",
+    "cost": "5.6E-7"
+  },
+  {
+    "object_id": "ap-o17lPj6jjElmmCGJ0JDcw9",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "T4",
+    "cost": "0.00030003"
+  },
+  {
+    "object_id": "ap-o17lPj6jjElmmCGJ0JDcw9",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "CPU",
+    "cost": "0.00000329"
+  },
+  {
+    "object_id": "ap-odVF53lFTuPuOaDxVxVEJp",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00001237"
+  },
+  {
+    "object_id": "ap-odVF53lFTuPuOaDxVxVEJp",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "Memory",
+    "cost": "0.00365133"
+  },
+  {
+    "object_id": "ap-odVF53lFTuPuOaDxVxVEJp",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "T4",
+    "cost": "0.18990003"
+  },
+  {
+    "object_id": "ap-odVF53lFTuPuOaDxVxVEJp",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T13:00:00",
+    "resource": "CPU",
+    "cost": "0.01617719"
+  },
+  {
+    "object_id": "ap-bUNWiaPi0nAbAW0ndH04V5",
+    "description": "kushagra-fogo-pacs-repro-parallel",
+    "environment": "main",
+    "interval_start": "2026-12-06T14:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00009192"
+  },
+  {
+    "object_id": "ap-bUNWiaPi0nAbAW0ndH04V5",
+    "description": "kushagra-fogo-pacs-repro-parallel",
+    "environment": "main",
+    "interval_start": "2026-12-06T14:00:00",
+    "resource": "Memory",
+    "cost": "0.08897644"
+  },
+  {
+    "object_id": "ap-bUNWiaPi0nAbAW0ndH04V5",
+    "description": "kushagra-fogo-pacs-repro-parallel",
+    "environment": "main",
+    "interval_start": "2026-12-06T14:00:00",
+    "resource": "T4",
+    "cost": "4.58168229"
+  },
+  {
+    "object_id": "ap-bUNWiaPi0nAbAW0ndH04V5",
+    "description": "kushagra-fogo-pacs-repro-parallel",
+    "environment": "main",
+    "interval_start": "2026-12-06T14:00:00",
+    "resource": "CPU",
+    "cost": "0.38029060"
+  },
+  {
+    "object_id": "ap-odVF53lFTuPuOaDxVxVEJp",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T14:00:00",
+    "resource": "Memory",
+    "cost": "0.00095108"
+  },
+  {
+    "object_id": "ap-odVF53lFTuPuOaDxVxVEJp",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T14:00:00",
+    "resource": "T4",
+    "cost": "0.04987847"
+  },
+  {
+    "object_id": "ap-odVF53lFTuPuOaDxVxVEJp",
+    "description": "kushagra-fogo-pacs-repro",
+    "environment": "main",
+    "interval_start": "2026-12-06T14:00:00",
+    "resource": "CPU",
+    "cost": "0.00416627"
+  },
+  {
+    "object_id": "ap-bUNWiaPi0nAbAW0ndH04V5",
+    "description": "kushagra-fogo-pacs-repro-parallel",
+    "environment": "main",
+    "interval_start": "2026-12-06T15:00:00",
+    "resource": "Memory",
+    "cost": "0.01160471"
+  },
+  {
+    "object_id": "ap-bUNWiaPi0nAbAW0ndH04V5",
+    "description": "kushagra-fogo-pacs-repro-parallel",
+    "environment": "main",
+    "interval_start": "2026-12-06T15:00:00",
+    "resource": "T4",
+    "cost": "0.49631505"
+  },
+  {
+    "object_id": "ap-bUNWiaPi0nAbAW0ndH04V5",
+    "description": "kushagra-fogo-pacs-repro-parallel",
+    "environment": "main",
+    "interval_start": "2026-12-06T15:00:00",
+    "resource": "CPU",
+    "cost": "0.04290624"
+  }
+]

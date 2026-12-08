@@ -1,0 +1,33 @@
+{
+  "batch_size": 64,
+  "bf16": true,
+  "dataset": "tanganke/stanford_cars",
+  "elapsed_seconds": 166.20702815055847,
+  "epoch_metrics": [],
+  "epochs": 5,
+  "final_accuracy": 0.8226588732744684,
+  "final_accuracy_percent": 82.26588732744685,
+  "gpu_hours": 0.046168618930710684,
+  "gpu_name": "NVIDIA L4",
+  "init_lora_weights": true,
+  "learning_rate": 0.005,
+  "lora_alpha": 64,
+  "method": "lora",
+  "micro_batch_size": 16,
+  "model": "google/vit-base-patch16-224-in21k",
+  "num_labels": 196,
+  "optimizer_steps": 640,
+  "peak_cuda_memory_bytes": 1853561856,
+  "rank": 32,
+  "scope": "full",
+  "seed": 2,
+  "target_modules": [
+    "query",
+    "value"
+  ],
+  "torch": "2.6.0+cu124",
+  "transformers": "4.55.0",
+  "use_dora": false,
+  "use_rslora": false,
+  "warmup_seconds": 0.0
+}

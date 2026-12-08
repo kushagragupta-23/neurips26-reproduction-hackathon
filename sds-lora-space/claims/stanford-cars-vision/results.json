@@ -1,0 +1,40 @@
+{
+  "claim_id": "2606.16454/table-11",
+  "verdict": "falsified",
+  "deterministic": false,
+  "quantities": [
+    {
+      "key": "rank8_sds_lora_test_accuracy",
+      "paper_value": 80.41,
+      "measured": [
+        80.06466857356051,
+        80.33826638477801,
+        80.59942793184928
+      ],
+      "unit": "%",
+      "direction": "higher_is_better",
+      "tolerance": {
+        "abs": 0.5
+      }
+    },
+    {
+      "key": "rank32_sds_lora_test_accuracy",
+      "paper_value": 82.95,
+      "measured": [
+        82.62653898768811,
+        83.17373461012312,
+        83.23591593085438
+      ],
+      "unit": "%",
+      "direction": "higher_is_better",
+      "tolerance": {
+        "abs": 0.5
+      }
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ]
+}

@@ -1,0 +1,70 @@
+# FOGO PACS domain-incremental reproduction
+
+**Final verdict: FALSIFIED** — Muon−FOGO forgetting gap 0.78 points; FOGO−Muon AP difference +0.33 points.
+
+## Executive summary
+
+- Muon reproduction: AP **88.92±0.98**, AF **7.42±2.07** versus paper AP 89.20 and AF 7.56±0.90.
+- FOGO reproduction: AP **89.25±1.83**, AF **6.63±1.36** versus paper AP 90.24 and AF 4.21±0.85.
+- Adam is included as the paper reference baseline but is not the central comparison.
+- The Muon control landing close to the paper is evidence that the converted PACS pipeline and upstream protocol are behaving as intended.
+
+## Aggregate measured results
+
+| method | cells | AP mean±std | AF mean±std | in-run GPU-hours | peak observed memory |
+|---|---:|---:|---:|---:|---:|
+| Adam | 6 | 86.98±0.89 | 9.82±2.18 | 2.731 | 4738 MiB |
+| Muon | 6 | 88.92±0.98 | 7.42±2.07 | 2.909 | 4594 MiB |
+| FOGO | 6 | 89.25±1.83 | 6.63±1.36 | 3.558 | 4724 MiB |
+
+## Cell-by-cell paired comparison: FOGO versus Muon
+
+| order | seed | AP diff FOGO−Muon | AF reduction Muon−FOGO | Muon AP/AF | FOGO AP/AF |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | +1.60 | +1.80 | 89.5/7.7 | 91.1/5.9 |
+| 0 | 1 | +1.10 | +1.10 | 90.3/6.7 | 91.4/5.6 |
+| 1 | 0 | +1.30 | +2.30 | 87.5/11.0 | 88.8/8.7 |
+| 1 | 1 | +0.80 | +0.30 | 88.7/8.1 | 89.5/7.8 |
+| 2 | 0 | -0.20 | +0.00 | 88.3/5.2 | 88.1/5.2 |
+| 2 | 1 | -2.60 | -0.80 | 89.2/5.8 | 86.6/6.6 |
+
+Across the six matched order/seed cells: AF reduction mean **0.78±1.17** points (range -0.80 to 2.30); AP difference mean **+0.33±1.56** points.
+
+## Exact compute and billing ledger
+
+Metered cost from Modal’s workspace billing API. These are dollar costs including CPU/memory/startup overhead, not naive GPU-time-only estimates.
+
+| Modal app | purpose | metered cost |
+|---|---|---:|
+| `ap-bUNWiaPi0nAbAW0ndH04V5` | parallel full 18-cell matrix | $5.6019 |
+| `ap-odVF53lFTuPuOaDxVxVEJp` | stopped sequential attempt (partial, disclosed) | $0.2647 |
+| `ap-0BFuvKAOQid60BIsZJiSt7` | successful smoke test | $0.0647 |
+| **total FOGO-related measured apps** | | **$5.9313** |
+
+Raw hourly export: `analysis/modal_billing_today.json`. Measured in-run GPU time is additionally reported per run in `analysis/per_run_metrics.csv`.
+
+## Exact protocol and environment
+
+- official upstream: `cruiseresearchgroup/FOGO` commit `59a769f53c781c7ce5351551b1a4e948f6ca1619`; upstream `scripts/run_pacs.sh` and training code unchanged;
+- PACS source: `flwrlabs/pacs` revision `394113073258ead631f617d2e13bb377c0715c4b`, converted at runtime; images are not redistributed;
+- full protocol: ER buffer 100, replay batch 32, lr 5e-5, batch 32, 15 epochs/domain, orders 0/1/2, seeds 0/1, frozen BN statistics, ImageNet-pretrained ResNet-18;
+- environment: Python 3.12, torch 2.9.1, torchvision 0.24.1, numpy 1.26.4, datasets 2.21.0, pyarrow 17.0.0; Python 3.12 is a disclosed deviation because Modal 1.7.0 no longer supports upstream-tested Python 3.10 images;
+- execution: one T4 Modal container per method/order/seed cell, with independent logs, elapsed time, and observed GPU-memory polling.
+
+## Failure and infrastructure history
+
+1. Initial smoke failed because datasets 3.6.0 pulled a pyarrow build incompatible with FOGO’s NumPy 1.26.4 pin. Fixed with datasets 2.21.0 and pyarrow 17.0.0; failure log is preserved.
+2. Successful smoke app `ap-0BFuvKAOQid60BIsZJiSt7` validated conversion, training, metric parsing, and volume output at reduced scale.
+3. A sequential full launcher `ap-odVF53lFTuPuOaDxVxVEJp` was stopped after its first nearly complete Adam cell because 18 sequential cells would take many hours. Its partial cost is included above.
+4. The parallel full matrix `ap-bUNWiaPi0nAbAW0ndH04V5` preserves the same upstream protocol but runs one cell per container. This changes scheduling, not the mathematical training protocol.
+
+## Reproduce
+
+```bash
+cd reproduce
+modal run modal_parallel.py --mode dry-run
+modal run modal_parallel.py --mode smoke
+modal run modal_parallel.py --mode full-with-adam
+```
+
+Complete raw logs and per-cell `run_metrics.json` files are under `results/modal_parallel_full/20261206-193507-parallel-full-with-adam/`.

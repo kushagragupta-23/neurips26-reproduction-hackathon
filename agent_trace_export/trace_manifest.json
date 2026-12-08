@@ -1,0 +1,9 @@
+{
+  "papers": [
+    "2606.10406",
+    "2606.16454"
+  ],
+  "scrubbed": true,
+  "harness": "Devin CLI / SWE-2.1 Max",
+  "human_involvement": "steering"
+}

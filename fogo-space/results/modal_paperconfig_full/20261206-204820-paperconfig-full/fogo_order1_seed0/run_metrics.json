@@ -1,0 +1,34 @@
+{
+  "average_forgetting": 8.200000000000001,
+  "average_performance": 89.60000000000001,
+  "backward_transfer": -7.1,
+  "cell": "fogo_order1_seed0",
+  "command": "bash scripts/run_pacs.sh",
+  "dataset": {
+    "repo": "flwrlabs/pacs",
+    "revision": "394113073258ead631f617d2e13bb377c0715c4b"
+  },
+  "elapsed_s": 2496.5478179454803,
+  "env": {
+    "CL": "er",
+    "DEVICE": "cuda:0",
+    "EXTRA_ARGS": "",
+    "METHODS": "fogo",
+    "ORDERS": "1",
+    "PACS_ROOT": "/results/pacs-data/PACS",
+    "SEEDS": "0"
+  },
+  "epochs_per_domain": 15,
+  "gpu": "T4",
+  "gpu_hours": 0.6934855049848556,
+  "gpu_memory_mb_peak_observed": 4640.0,
+  "method": "fogo",
+  "order": 1,
+  "returncode": 0,
+  "run_id": "20261206-204820-paperconfig-full",
+  "seed": 0,
+  "upstream": {
+    "sha": "59a769f53c781c7ce5351551b1a4e948f6ca1619",
+    "url": "https://github.com/cruiseresearchgroup/FOGO"
+  }
+}

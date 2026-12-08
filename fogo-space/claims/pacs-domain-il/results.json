@@ -1,0 +1,79 @@
+{
+  "claim_id": "2606.10406/table-1",
+  "verdict": "falsified",
+  "deterministic": false,
+  "quantities": [
+    {
+      "key": "fogo_average_performance",
+      "paper_value": 90.24,
+      "measured": [
+        91.10000000000001,
+        88.8,
+        88.1,
+        91.4,
+        89.5,
+        86.6
+      ],
+      "unit": "%",
+      "direction": "higher_is_better",
+      "tolerance": {
+        "abs": 1.0
+      }
+    },
+    {
+      "key": "fogo_average_forgetting",
+      "paper_value": 4.21,
+      "measured": [
+        5.8999999999999995,
+        8.7,
+        5.2,
+        5.6000000000000005,
+        7.8,
+        6.6000000000000005
+      ],
+      "unit": "%",
+      "direction": "lower_is_better",
+      "tolerance": {
+        "abs": 1.0
+      }
+    },
+    {
+      "key": "muon_average_performance",
+      "paper_value": 89.2,
+      "measured": [
+        89.5,
+        87.5,
+        88.3,
+        90.3,
+        88.7,
+        89.2
+      ],
+      "unit": "%",
+      "direction": "higher_is_better",
+      "tolerance": {
+        "abs": 1.0
+      }
+    },
+    {
+      "key": "muon_average_forgetting",
+      "paper_value": 7.56,
+      "measured": [
+        7.7,
+        11.0,
+        5.2,
+        6.7,
+        8.1,
+        5.800000000000001
+      ],
+      "unit": "%",
+      "direction": "lower_is_better",
+      "tolerance": {
+        "abs": 1.0
+      }
+    }
+  ],
+  "seeds": [
+    0,
+    1
+  ]
+}

@@ -1,0 +1,36 @@
+schema: neurips26-repro/v1
+paper:
+  id: 2606.10406
+  official_code:
+    url: https://github.com/cruiseresearchgroup/FOGO
+    sha: 59a769f53c781c7ce5351551b1a4e948f6ca1619
+env:
+  kind: pip
+  base_image: python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+  data:
+    - {hub_id: flwrlabs/pacs, revision: 394113073258ead631f617d2e13bb377c0715c4b}
+compute:
+  hardware: 1x NVIDIA T4 per Modal container, fan-out over 18 method/order/seed cells
+  gpu_hours: 9.198176
+  job_ids: [ap-bUNWiaPi0nAbAW0ndH04V5, ap-odVF53lFTuPuOaDxVxVEJp, ap-0BFuvKAOQid60BIsZJiSt7]
+claims:
+  - id: 2606.10406/table-1
+    anchor: Table 1 — PACS domain-incremental ER comparison
+    scale: full
+    entrypoint: claims/pacs-domain-il/run.sh
+    runtime_s: 2178
+    verdict: configuration-dependent partial reproduction (falsified for released-code defaults)
+    confidence: 0.82
+    justification: Full official PACS protocol over three orders and two seeds; Muon control is close to paper. Python 3.12 is disclosed as a necessary Modal-image deviation.
+    defect:
+      type: reproducer_limitation
+      location: {kind: table, ref: Table 1}
+      repro: See analysis/RESULTS.md and raw per-cell logs.
+    deterministic: false
+provenance:
+  harness: other
+  models: [devin-swe-2.1-max]
+  human_involvement: steering
+  consulted_other_repros: false
+  trace: https://huggingface.co/datasets/kushagragupta1998/neurips26-repro-agent-traces
+consent: {license: mit, pii_scrubbed: true, terms_accepted: false}

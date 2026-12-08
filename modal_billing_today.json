@@ -1,0 +1,66 @@
+[
+  {
+    "object_id": "ap-5zZzxLGY3KmiJHv7IeHq8e",
+    "description": "kushagra-sdslora-mechanism-probe",
+    "environment": "main",
+    "interval_start": "2026-12-07T09:00:00",
+    "resource": "Network Egress",
+    "cost": "9.6E-7"
+  },
+  {
+    "object_id": "ap-5zZzxLGY3KmiJHv7IeHq8e",
+    "description": "kushagra-sdslora-mechanism-probe",
+    "environment": "main",
+    "interval_start": "2026-12-07T09:00:00",
+    "resource": "Memory",
+    "cost": "0.00031824"
+  },
+  {
+    "object_id": "ap-5zZzxLGY3KmiJHv7IeHq8e",
+    "description": "kushagra-sdslora-mechanism-probe",
+    "environment": "main",
+    "interval_start": "2026-12-07T09:00:00",
+    "resource": "L4",
+    "cost": "0.03412233"
+  },
+  {
+    "object_id": "ap-5zZzxLGY3KmiJHv7IeHq8e",
+    "description": "kushagra-sdslora-mechanism-probe",
+    "environment": "main",
+    "interval_start": "2026-12-07T09:00:00",
+    "resource": "CPU",
+    "cost": "0.00310623"
+  },
+  {
+    "object_id": "ap-uqb2fXkwr9SgoR5j3KkN4F",
+    "description": "kushagra-fogo-pacs-paper-config-check",
+    "environment": "main",
+    "interval_start": "2026-12-07T09:00:00",
+    "resource": "Network Egress",
+    "cost": "0.00004734"
+  },
+  {
+    "object_id": "ap-uqb2fXkwr9SgoR5j3KkN4F",
+    "description": "kushagra-fogo-pacs-paper-config-check",
+    "environment": "main",
+    "interval_start": "2026-12-07T09:00:00",
+    "resource": "Memory",
+    "cost": "0.02980683"
+  },
+  {
+    "object_id": "ap-uqb2fXkwr9SgoR5j3KkN4F",
+    "description": "kushagra-fogo-pacs-paper-config-check",
+    "environment": "main",
+    "interval_start": "2026-12-07T09:00:00",
+    "resource": "T4",
+    "cost": "1.33140829"
+  },
+  {
+    "object_id": "ap-uqb2fXkwr9SgoR5j3KkN4F",
+    "description": "kushagra-fogo-pacs-paper-config-check",
+    "environment": "main",
+    "interval_start": "2026-12-07T09:00:00",
+    "resource": "CPU",
+    "cost": "0.11119031"
+  }
+]
