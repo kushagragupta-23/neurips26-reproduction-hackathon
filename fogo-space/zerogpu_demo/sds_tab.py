@@ -8,6 +8,13 @@ adapted to a target mapping; both methods start identical.
 """
 import numpy as np
 import torch
+
+def _safe_seed(seed):
+    try:
+        torch.manual_seed(seed)
+    except Exception:
+        pass
+
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -27,7 +34,7 @@ def make_problem(din=24, dout=24, rank=8, seed=0, n=512):
     return W0, X, Y
 
 def train_adapter(method, rank, steps=120, lr=0.05, seed=0, warmup=10):
-    torch.manual_seed(seed)
+    _safe_seed(seed)
     W0, X, Y = make_problem(rank=rank, seed=seed)
     din = W0.shape[1]; dout = W0.shape[0]
     A = (torch.rand(rank, din) - 0.5) * 0.2

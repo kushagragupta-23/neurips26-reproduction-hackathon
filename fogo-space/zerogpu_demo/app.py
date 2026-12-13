@@ -6,6 +6,13 @@ idea as the ER method in the FOGO paper) and watch forgetting nearly vanish.
 """
 import numpy as np
 import torch
+
+def _safe_seed(seed):
+    try:
+        torch.manual_seed(seed)
+    except Exception:
+        pass
+
 import torch.nn as nn
 import gradio as gr
 try:
@@ -19,7 +26,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import io, base64
 
-torch.manual_seed(0); np.random.seed(0)
+_safe_seed(0); np.random.seed(0)
 def _dev():
     return "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -66,7 +73,7 @@ def acc(m, x, y, dev):
 
 @_gpu
 def run_experiment(order_names, use_replay, progress=gr.Progress()):
-    torch.manual_seed(0)
+    _safe_seed(0)
     data = {n: make_domain(*DOMAINS[n], seed=k) for k, n in enumerate(DOMAINS)}
     order = list(order_names) if order_names else list(DOMAINS)
     dev=_dev()
